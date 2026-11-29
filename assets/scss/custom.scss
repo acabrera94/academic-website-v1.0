@@ -35,3 +35,14 @@
 @media (max-width:768px){ .research-layout { flex-direction:column; width:100%; left:0; transform:none; .research-side{position:static;width:100%;} } }
 .article-style:has(.research-layout) { overflow:visible; }
 .research-side figure + figure { margin-top:1.5rem; }
+
+/* Email on the Contact page, shown as an inline code chip */
+code.email-chip {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  color: inherit;
+  background: rgba(175, 184, 193, 0.2);
+  border-radius: 6px;
+  padding: 0.2em 0.4em;
+  white-space: nowrap;
+}
