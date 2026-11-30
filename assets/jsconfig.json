@@ -2,7 +2,7 @@
  "compilerOptions": {
   "paths": {
    "*": [
-    "../themes/github.com/wowchemy/wowchemy-hugo-themes/modules/wowchemy/v5/assets/*"
+    "..\\themes\\github.com\\wowchemy\\wowchemy-hugo-themes\\modules\\wowchemy\\v5\\assets\\*"
    ]
   }
  }
