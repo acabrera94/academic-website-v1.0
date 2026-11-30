@@ -3,13 +3,14 @@
   border: 1px solid rgba(0, 0, 0, 0.1);
   border-left: 4px solid var(--primary, #1565c0);
   border-radius: 8px;
-  padding: 1.25rem 1.5rem;
-  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
   background: rgba(0, 0, 0, 0.02);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
 
-  .research-title { font-weight: 700; font-size: 1.1rem; margin-bottom: 0.4rem; }
-  .research-summary { margin-bottom: 0.6rem; }
+  .research-title { font-weight: 700; font-size: 1rem; line-height: 1.45; margin-bottom: 0.35rem; }
+  .research-summary { font-size: 0.9rem; line-height: 1.55; margin-bottom: 0.5rem; }
+  details { font-size: 0.9rem; margin-bottom: 0; }
   p:last-child { margin-bottom: 0; }
   details summary { cursor: pointer; color: var(--primary, #1565c0); font-weight: 500; }
   details[open] summary { margin-bottom: 0.6rem; }
@@ -34,6 +35,7 @@
 }
 @media (max-width:768px){ .research-layout { flex-direction:column; width:100%; left:0; transform:none; .research-side{position:static;width:100%;} } }
 .article-style:has(.research-layout) { overflow:visible; }
+.research-side figure { margin-top:0; }
 .research-side figure + figure { margin-top:1.5rem; }
 
 /* Email on the Contact page, shown as an inline code chip */
