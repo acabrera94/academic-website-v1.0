@@ -6,6 +6,7 @@ editable: false
 share: false
 ---
 
+Prior to coming to Michigan, I mainly conducted research on social movements and political participation. That research experience led to the publication of [Chilean youth's views on institutional politics](https://ultimadecada.uchile.cl/index.php/UD/article/view/72907) and the [narratives of the 2019 Chilean outburst counter-protesters](https://revistas.unc.edu.ar/index.php/anuariohistoria/article/view/34646).
 
 ## Work in Progress
 
