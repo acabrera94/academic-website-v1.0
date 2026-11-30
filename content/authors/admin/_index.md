@@ -33,7 +33,7 @@ social:
   link: https://orcid.org/0000-0003-4519-0314
 - icon: goodreads
   icon_pack: fab
-  link: https://www.goodreads.com/user/show/64665244-lvaro-cabrera
+  link: https://www.goodreads.com/alvaro_cbm
 - icon: github
   icon_pack: fab
   link: https://github.com/acabrera94
