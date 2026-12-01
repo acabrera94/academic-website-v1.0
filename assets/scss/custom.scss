@@ -48,3 +48,24 @@ code.email-chip {
   padding: 0.2em 0.4em;
   white-space: nowrap;
 }
+
+/* Teaching page: spacing hierarchy and testimonial quotes */
+.teaching {
+  // Institution: biggest gap, with a thin rule to start a new group
+  h2 { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(0,0,0,.08); }
+  h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+  // Role: small label sitting right under the institution
+  h3 { margin-top: .35rem; margin-bottom: 1.25rem; font-size: .85rem; font-weight: 600;
+       text-transform: uppercase; letter-spacing: .06em; opacity: .6; }
+  // Course lines: clear gap between courses, tight to their own testimonials
+  > p { margin: 0 0 .3rem; }
+  > p + p, > details + p { margin-top: 1.5rem; }
+  details { margin: 0; font-size: .9rem; }
+  details summary { cursor: pointer; color: var(--primary, #1565c0); font-weight: 500; }
+  details[open] summary { margin-bottom: .75rem; }
+  // Testimonials: quiet, indented, set off by a border
+  blockquote { margin: 0 0 1rem .2rem; padding: .1rem 0 .1rem 1rem;
+    border-left: 3px solid var(--primary, #1565c0); line-height: 1.6;
+    p { margin: 0 0 .4rem; padding: 0; border: 0; font-size: .95rem; font-style: italic; }
+    p:last-child { margin-bottom: 0; font-style: normal; font-size: .8rem; opacity: .75; } }
+}
