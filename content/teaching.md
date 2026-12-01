@@ -25,7 +25,6 @@ share: false
 </details>
 
 **Introduction to Sociological Theory (SOC 305)** to Roi Livne, Fall 2025
-
 <details>
 <summary>Student testimonials (2)</summary>
 
@@ -35,6 +34,7 @@ share: false
 > "Lots to say here! This course has very complex concepts and I really felt that the way you facilitated discussions was paramount in my ability to understand the course. The structure of section was great and allowed us to push our understanding and ensure we understood course concepts. I found the debriefs where you would ask questions after each exercise (either writing or group) were very good and you explained concepts clearly and in ways that made them stick in my brain. Also, I really appreciate how you advocated for our needs throughout the semester within the teaching team and the general respect you have for us as students. The study guide for the quiz was also very helpful! Thank you!"
 > — Student, SOC 305, Fall 2025
 </details>
+
 
 ## Universidad de Chile
 ### Teaching Associate
