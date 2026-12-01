@@ -10,10 +10,10 @@ share: false
 
 ## University of Michigan
 
-**Graduate Student Instructor**, *Sociological Research Methods (SOC 310)*, Fall 2026--present 
+**Graduate Student Instructor**, *Sociological Research Methods (SOC 310)* to Andrei Boutyline, Fall 2026--present 
 
 
-**Graduate Student Instructor**, *Introduction to Sociological Theory (SOC 305)*, Winter 2026
+**Graduate Student Instructor**, *Introduction to Sociological Theory (SOC 305)* to Terry McGinn, Winter 2026
 
 <details>
 <summary>Student testimonials (2)</summary>
@@ -26,7 +26,7 @@ share: false
 
 </details>
 
-**Graduate Student Instructor**, *Introduction to Sociological Theory (SOC 305)*, Fall 2025
+**Graduate Student Instructor**, *Introduction to Sociological Theory (SOC 305)* to Roi Livne, Fall 2025
 
 <details>
 <summary>Student testimonials (2)</summary>
