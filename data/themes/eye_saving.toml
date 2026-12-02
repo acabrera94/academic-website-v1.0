@@ -1,13 +1,13 @@
 # Theme pack for the "Eye-saving" mode (moon icon in the menu).
-# Day colors match Wowchemy's Minimal theme; night colors are a warm,
+# Day colors are Minimal with crimson accents; night colors are a warm,
 # low-glare dark palette (no bright white, no blue).
 name = "Eye saving"
 
 [light]
-  primary = "#1565c0"
+  primary = "#a4161a"
   menu_primary = "#fff"
   menu_text = "#34495e"
-  menu_text_active = "#2962ff"
+  menu_text_active = "#a4161a"
   menu_title = "#2b2b2b"
   home_section_odd = "rgb(255, 255, 255)"
   home_section_even = "rgb(247, 247, 247)"

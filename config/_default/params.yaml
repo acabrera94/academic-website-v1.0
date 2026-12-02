@@ -6,7 +6,7 @@
 # Appearance
 
 appearance:
-  theme_day: minimal
+  theme_day: eye_saving
   theme_night: eye_saving
   font: classic
   font_size: L
