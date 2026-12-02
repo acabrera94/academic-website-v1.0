@@ -69,3 +69,19 @@ code.email-chip {
     p { margin: 0 0 .4rem; padding: 0; border: 0; font-size: .95rem; font-style: italic; }
     p:last-child { margin-bottom: 0; font-style: normal; font-size: .8rem; opacity: .75; } }
 }
+
+/* Eye-saving mode (moon icon > Eye-saving): warm, low-glare dark palette.
+   Background and link colors come from data/themes/eye_saving.toml. */
+body.dark {
+  color: #e2d4bf;
+  h1, h2, h3, h4, h5, h6, .article-title a, .portrait-title h2 { color: #efe2cf; }
+  img { filter: brightness(.9); }
+  --primary: #e0a679;
+  .research-card { border-color: rgba(255, 235, 210, .12); border-left-color: #e0a679; background: rgba(255, 235, 210, .03); box-shadow: none; }
+  code.email-chip { background: rgba(255, 235, 210, .1); }
+  .teaching h2 { border-top-color: rgba(255, 235, 210, .12); }
+  .teaching h2:first-child { border-top: 0; }
+  .research-card details summary, .teaching details summary { color: #e0a679; }
+  .teaching blockquote { border-left-color: #e0a679; }
+  .page-footer, .page-footer a { color: rgba(226, 212, 191, .7); }
+}

@@ -1,0 +1,12 @@
+# Labels for the display menu (moon icon) in the navbar
+- id: theme_selector
+  translation: Reading mode
+
+- id: theme_light
+  translation: Light
+
+- id: theme_dark
+  translation: Eye-saving
+
+- id: theme_auto
+  translation: Automatic
