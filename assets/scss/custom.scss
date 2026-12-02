@@ -1,7 +1,7 @@
 // Card style for projects on the Research page
 .research-card {
   border: 1px solid rgba(0, 0, 0, 0.1);
-  border-left: 4px solid var(--primary, #1565c0);
+  border-left: 4px solid $sta-primary;
   border-radius: 8px;
   padding: 1rem 1.25rem;
   margin: 1rem 0;
@@ -12,7 +12,7 @@
   .research-summary { font-size: 0.9rem; line-height: 1.55; margin-bottom: 0.5rem; }
   details { font-size: 0.9rem; margin-bottom: 0; }
   p:last-child { margin-bottom: 0; }
-  details summary { cursor: pointer; color: var(--primary, #1565c0); font-weight: 500; }
+  details summary { cursor: pointer; color: $sta-primary; font-weight: 500; }
   details[open] summary { margin-bottom: 0.6rem; }
 }
 
@@ -61,11 +61,11 @@ code.email-chip {
   > p { margin: 0 0 .3rem; }
   > p + p, > details + p { margin-top: 1.5rem; }
   details { margin: 0; font-size: .9rem; }
-  details summary { cursor: pointer; color: var(--primary, #1565c0); font-weight: 500; }
+  details summary { cursor: pointer; color: $sta-primary; font-weight: 500; }
   details[open] summary { margin-bottom: .75rem; }
   // Testimonials: quiet, indented, set off by a border
   blockquote { margin: 0 0 1rem .2rem; padding: .1rem 0 .1rem 1rem;
-    border-left: 3px solid var(--primary, #1565c0); line-height: 1.6;
+    border-left: 3px solid $sta-primary; line-height: 1.6;
     p { margin: 0 0 .4rem; padding: 0; border: 0; font-size: .95rem; font-style: italic; }
     p:last-child { margin-bottom: 0; font-style: normal; font-size: .8rem; opacity: .75; } }
 }
