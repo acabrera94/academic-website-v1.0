@@ -27,7 +27,7 @@ share: false
 > — Student, SOC 305, Winter 2026
 
 > "This discussion always helped me understand the class and lecture materials much better. A lot of the times Alvaro took confusing concepts from lecture and connected to and explained it in an easier way to understand."
-> - Student, SOC 305, Winter 2026
+> — Student, SOC 305, Winter 2026
 
 </details>
 
