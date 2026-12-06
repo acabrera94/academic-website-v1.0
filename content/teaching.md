@@ -16,7 +16,7 @@ share: false
 
 **Introduction to Sociological Theory (SOC 305)**, with Terry McGinn, Winter 2026
 <details>
-<summary>Student testimonials (2)</summary>
+<summary>Student testimonials (3)</summary>
 
 > "I liked how interactive Alvaro was when teaching. He used a lot of humor and pop culture references to explain content. I truly think his lecture style helped me understand the content better. He was also really good at answering questions or clarifying when needed! I appreciated the old school style of writing on the chalkboard."
 >
@@ -25,6 +25,9 @@ share: false
 > "I love the engaging atmosphere during our discussion. Alvaro also did a lot of little questions and "polls" that helped me stay engaged and interested in the topic and participate more than I have in any other discussion section."
 >
 > — Student, SOC 305, Winter 2026
+
+> "This discussion always helped me understand the class and lecture materials much better. A lot of the times Alvaro took confusing concepts from lecture and connected to and explained it in an easier way to understand."
+> - Student, SOC 305, Winter 2026
 
 </details>
 
