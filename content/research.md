@@ -42,7 +42,7 @@ Prior to coming to Michigan, I mainly conducted research on social movements and
 
 </div>
 <div class="research-side">
-<div class="rotator" data-interval="8000">
+<div class="rotator" data-interval="5000">
 <figure class="is-active">
 <img src="/media/research/banker-wife.jpg" alt="The Money Changer and His Wife, by Quentin Matsys">
 <figcaption>The Money Changer and His Wife, Quentin Matsys, 1514. Musée du Louvre. Public domain, via Wikimedia Commons.</figcaption>
