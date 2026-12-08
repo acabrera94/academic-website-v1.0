@@ -1,0 +1,23 @@
+<script>
+/* Crossfade the figures inside any .rotator box every data-interval milliseconds. */
+document.querySelectorAll('.rotator').forEach(function (box) {
+  var slides = box.querySelectorAll('figure');
+  if (slides.length < 2) return;
+  var i = 0, paused = false;
+  var ms = parseInt(box.dataset.interval, 10) || 8000;
+
+  // Respect visitors who asked their system for less motion
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  // Pause while the mouse is over the picture
+  box.addEventListener('mouseenter', function () { paused = true; });
+  box.addEventListener('mouseleave', function () { paused = false; });
+
+  setInterval(function () {
+    if (paused || document.hidden) return;
+    slides[i].classList.remove('is-active');
+    i = (i + 1) % slides.length;   // next one, wrapping back to the first
+    slides[i].classList.add('is-active');
+  }, ms);
+});
+</script>

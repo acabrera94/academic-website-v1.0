@@ -42,13 +42,27 @@ Prior to coming to Michigan, I mainly conducted research on social movements and
 
 </div>
 <div class="research-side">
-<figure>
+<div class="rotator" data-interval="8000">
+<figure class="is-active">
 <img src="/media/research/banker-wife.jpg" alt="The Money Changer and His Wife, by Quentin Matsys">
 <figcaption>The Money Changer and His Wife, Quentin Matsys, 1514. Musée du Louvre. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 <figure>
-<img src="/media/research/song-of-the-lark.jpg" alt="The Song of the Lark, by Jules Breton">
+<img src="/media/research/quarto-stato.jpg" alt="The Fourth Estate, by Giuseppe Pellizza da Volpedo" loading="lazy">
+<figcaption>The Fourth Estate (Il Quarto Stato), Giuseppe Pellizza da Volpedo, 1901. Museo del Novecento, Milan. Public domain, via Wikimedia Commons.</figcaption>
+</figure>
+<figure>
+<img src="/media/research/the-iron-rolling-mill.jpg" alt="The Iron Rolling Mill, by Adolph Menzel" loading="lazy">
+<figcaption>The Iron Rolling Mill (Modern Cyclopes), Adolph Menzel, 1872–1875. Alte Nationalgalerie, Berlin. Public domain, via Wikimedia Commons.</figcaption>
+</figure>
+<figure>
+<img src="/media/research/song-of-the-lark.jpg" alt="The Song of the Lark, by Jules Breton" loading="lazy">
 <figcaption>The Song of the Lark, Jules Breton, 1884. Art Institute of Chicago. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
+<figure>
+<img src="/media/research/capitalist-piramid.jpg" alt="Pyramid of Capitalist System, Industrial Workers of the World poster" loading="lazy">
+<figcaption>Pyramid of Capitalist System, Industrial Worker (IWW), 1911. Public domain, via Wikimedia Commons.</figcaption>
+</figure>
+</div>
 </div>
 </div>

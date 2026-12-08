@@ -85,3 +85,16 @@ body.dark {
   .teaching blockquote { border-left-color: #e0a679; }
   .page-footer, .page-footer a { color: rgba(226, 212, 191, .7); }
 }
+
+/* Research page: pictures that crossfade one after another (see hooks/body-end/rotator.html) */
+.rotator { display: grid; }
+.rotator figure {
+  grid-area: 1 / 1;          /* every figure in the same cell, stacked */
+  align-self: start;
+  margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1.2s ease, visibility 1.2s;
+}
+.rotator figure.is-active { opacity: 1; visibility: visible; }
+.research-side .rotator figure + figure { margin-top: 0; }
