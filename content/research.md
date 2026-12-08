@@ -56,7 +56,7 @@ Prior to coming to Michigan, I mainly conducted research on social movements and
 <figcaption>The Song of the Lark, Jules Breton, 1884. Art Institute of Chicago. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 <figure>
-<img src="/media/research/capitalist-piramid.jpg" alt="Pyramid of Capitalist System, Industrial Workers of the World poster" loading="lazy">
+<img src="/media/research/capitalism-pyramid.jpg" alt="Pyramid of Capitalist System, Industrial Workers of the World poster" loading="lazy">
 <figcaption>Pyramid of Capitalist System, Industrial Worker (IWW), 1911. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 </div>
