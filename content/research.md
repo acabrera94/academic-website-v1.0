@@ -48,10 +48,6 @@ Prior to coming to Michigan, I mainly conducted research on social movements and
 <figcaption>The Money Changer and His Wife, Quentin Matsys, 1514. Musée du Louvre. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 <figure>
-<img src="/media/research/quarto-stato.jpg" alt="The Fourth Estate, by Giuseppe Pellizza da Volpedo" loading="lazy">
-<figcaption>The Fourth Estate (Il Quarto Stato), Giuseppe Pellizza da Volpedo, 1901. Museo del Novecento, Milan. Public domain, via Wikimedia Commons.</figcaption>
-</figure>
-<figure>
 <img src="/media/research/the-iron-rolling-mill.jpg" alt="The Iron Rolling Mill, by Adolph Menzel" loading="lazy">
 <figcaption>The Iron Rolling Mill (Modern Cyclopes), Adolph Menzel, 1872–1875. Alte Nationalgalerie, Berlin. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
