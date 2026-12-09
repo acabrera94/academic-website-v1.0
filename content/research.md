@@ -60,12 +60,12 @@ Prior to coming to Michigan, I mainly conducted research on social movements and
 <figcaption>Power House Mechanic Working on Steam Pump, Lewis Hine, 1920. U.S. National Archives. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 <figure>
-<img src="/media/research/miner-at-the-exit.jpg" alt="Miner at the Exit of the Shaft" loading="lazy">
-<figcaption>Miner at the Exit of the Shaft. Public domain, via Wikimedia Commons.</figcaption>
+<img src="/media/research/miner-at-the-exit.jpg" alt="Miner at the Exit of the Shaft, by Constantin Meunier" loading="lazy">
+<figcaption>Miner at the Exit of the Shaft, Constantin Meunier. Meunier Museum, Brussels. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 <figure>
-<img src="/media/research/abandoned.jpg" alt="Abandoned" loading="lazy">
-<figcaption>Abandoned. Public domain, via Wikimedia Commons.</figcaption>
+<img src="/media/research/abandoned.jpg" alt="Abandoned, by Frants Henningsen" loading="lazy">
+<figcaption>Abandoned (Forladt), Frants Henningsen, 1888. ARoS Aarhus Kunstmuseum. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 </div>
 </div>
