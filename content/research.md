@@ -48,10 +48,6 @@ Prior to coming to Michigan, I mainly conducted research on social movements and
 <figcaption>The Money Changer and His Wife, Quentin Matsys, 1514. Musée du Louvre. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
 <figure>
-<img src="/media/research/the-iron-rolling-mill.jpg" alt="The Iron Rolling Mill, by Adolph Menzel" loading="lazy">
-<figcaption>The Iron Rolling Mill (Modern Cyclopes), Adolph Menzel, 1872–1875. Alte Nationalgalerie, Berlin. Public domain, via Wikimedia Commons.</figcaption>
-</figure>
-<figure>
 <img src="/media/research/song-of-the-lark.jpg" alt="The Song of the Lark, by Jules Breton" loading="lazy">
 <figcaption>The Song of the Lark, Jules Breton, 1884. Art Institute of Chicago. Public domain, via Wikimedia Commons.</figcaption>
 </figure>
