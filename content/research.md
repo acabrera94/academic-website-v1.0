@@ -23,7 +23,7 @@ Prior to coming to Michigan, I mainly conducted research on social movements and
 </div>
 
 <div class="research-card">
-<div class="research-title">For an Economic Sociology of Capitalism</div>
+<div class="research-title">Reopening the Hidden Abode: For an Economic Sociology of Capitalist Accumulation</div>
 <div class="research-summary">A review of how economic sociology has engaged with capitalism, and a case for bringing back the study of accumulation processes from an historical perspective.</div>
 <details>
 <summary>Abstract</summary>
