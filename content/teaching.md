@@ -12,7 +12,25 @@ share: false
 
 ## University of Michigan
 ### Graduate Student Instructor
-**Sociological Research Methods (SOC 310)**, with Andrei Boutyline, Fall 2026--present 
+**Sociological Research Methods (SOC 310)**, with Andrei Boutyline, Winter 2027--Present
+
+**Sociological Research Methods (SOC 310)**, with Andrei Boutyline, Fall 2026
+<details>
+<summary>Student testimonials (3)</summary>
+
+> "Alvaro was fantastic. When lectures or assignments felt confusing, he went out of his way to construct discussion material and guides to help. He even went above and beyond to send us additional guiding emails when he could sense our confusion. As a senior, he has been my favorite GSI thus far."
+>
+> — Student, SOC 310, Fall 2026
+
+> "Alvaro is an extremely helpful GSI. He takes time to answer questions and really guide students through the learning process. He is very responsive and listens to students feedback and implements it. Having had him as a GSI multiple times I truly feel that he has increased my educational outcomes and deepened my understanding of the subject. With this I have minimal feedback on what he should improve but rather appreciate his efforts to enhance my learning experience."
+>
+> — Student, SOC 310, Fall 2026
+
+> "I LOVE Alvaro and his teaching style. I've had him in the past for SOC 305 (theory) and was so excited to have him in 310. He grades fairly and provides plenty of feedback so we can improve upon our projects. He is very approachable, and we asked him plenty of questions about our project, to which he always took the time to sit down and really understand us and work with us. Section was helpful in understanding lecture material, as sometimes the prof would overcomplicate a concept and Alvaro would walk us through it. He was always really understanding and empathized when we had trouble!"
+> 
+> — Student, SOC 310, Fall 2026
+
+</details>
 
 **Introduction to Sociological Theory (SOC 305)**, with Terry McGinn, Winter 2026
 <details>
