@@ -8,7 +8,7 @@ share: false
 
 You can contact me at <code class="email-chip">cabreram[at]umich[dot]edu</code>. I am happy to talk about common research interests and collaboration opportunities. 
 
-Por último, si puedes leer esto, estoy más que dispuesto a responder dudas relacionadas con estudiar en Estados Unidos o, si ya estás en proceso, resolver dudas con la postulación.
+Por último, si puedes leer esto, estoy más que dispuesto a responder dudas sobre estudiar en Estados Unidos o, si ya estás en proceso, sobre la postulación.
 
 <div class="rotator" data-interval="5000">
 <figure class="is-active">
