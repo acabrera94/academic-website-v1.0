@@ -43,6 +43,9 @@ superuser: true
 title: Álvaro Cabrera
 ---
 
+<div class="home-layout">
+<div class="home-bio">
+
 Hello there! My name is **Álvaro Cabrera**, a **PhD candidate in Sociology** at the **University of Michigan, Ann Arbor**. I hold a Bachelor's degree in History and a Master's in Social Science from [Universidad de Chile](https://www.uchile.cl), as well as a Master's in Latin American Studies from the [University of Wisconsin-Madison](https://lacis.wisc.edu/). I am from [Santiago, Chile](https://maps.app.goo.gl/sfVKYPvddmoC6n9K6).
 {style="text-align: justify;"}
 
@@ -52,3 +55,8 @@ My [research interests](/research/) are broadly aligned with economic sociology,
 In my free time, I like to [lift weights](https://hevy.com/user/alvarocbm), play and watch football (soccer), especially if it's related to the team I support, [Universidad de Chile](https://www.udechile.cl/), listen to different types of music (although I have a weakness for [reggaeton](https://open.spotify.com/playlist/3F38a1L3oaqL25pifOshFH?si=dd7b20a57b1446f4)), reading literature, especially Latin American, and have a few drinks when the opportunity arises.
 {style="text-align: justify;"}
 
+</div>
+<figure class="home-photo">
+<img src="/media/home/alvaro.jpg" alt="Portrait of Álvaro Cabrera" width="800" height="1000">
+</figure>
+</div>
