@@ -100,3 +100,14 @@ body.dark {
 .research-side .rotator figure + figure { margin-top: 0; }
 .rotator img { width: 100%; height: auto; }
 .rotator figcaption { text-align: center; }
+
+/* Home page: bio on the left, portrait on the right (stacks on phones) */
+.home-layout { display:flex; gap:2.5rem; align-items:flex-start;
+  width:94vw; max-width:1000px; position:relative; left:50%; transform:translateX(-50%);
+  .home-bio { flex:1 1 62%; min-width:0; }
+  .home-photo { flex:0 0 32%; margin:0; position:sticky; top:90px;
+    img { width:100%; height:auto; border-radius:6px; display:block; } }
+}
+@media (max-width:768px){ .home-layout { flex-direction:column; width:100%; left:0; transform:none;
+  .home-photo { position:static; order:-1; width:70%; max-width:320px; margin:0 auto; } } }
+.article-style:has(.home-layout) { overflow:visible; }
