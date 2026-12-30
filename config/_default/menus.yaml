@@ -11,7 +11,7 @@ main:
     url: /teaching/
     weight: 35
   - name: CV
-    url: /uploads/cv.pdf
+    url: /cv/
     weight: 38
   - name: Contact
     url: /contact/
