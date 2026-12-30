@@ -102,6 +102,6 @@ body.dark {
 .rotator figcaption { text-align: center; }
 
 /* Home page: portrait above the name (theme avatar, kept 4:5; see layouts/partials/blocks/about_avatar.html) */
-.wg-about-avatar .avatar-wrapper { width:240px; height:auto; }
-.wg-about-avatar .avatar { width:240px; height:auto; max-width:240px; max-height:none; border-radius:6px; }
-@media (max-width:768px){ .wg-about-avatar .avatar-wrapper, .wg-about-avatar .avatar { width:200px; } }
+.wg-about-avatar .avatar-wrapper { width:190px; height:auto; }
+.wg-about-avatar .avatar { width:190px; height:auto; max-width:190px; max-height:none; border-radius:6px; }
+@media (max-width:768px){ .wg-about-avatar .avatar-wrapper, .wg-about-avatar .avatar { width:160px; } }
